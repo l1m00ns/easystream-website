@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="fr" data-tone="ardoise">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EasyStream, la régie de tes lives TikTok sur Windows</title>
+<meta name="description" content="Scènes, sources, son, alertes, objectifs et cadeaux dans une seule application Windows légère, écrite en Rust. Téléchargement gratuit.">
+<link rel="canonical" href="https://l1m00ns.github.io/easystream-website/">
+<meta name="theme-color" content="#29333a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="EasyStream">
+<meta property="og:title" content="EasyStream, la régie de tes lives TikTok sur Windows">
+<meta property="og:description" content="Scènes, sources, son, alertes, objectifs et cadeaux dans une seule application Windows légère, écrite en Rust. Téléchargement gratuit.">
+<meta property="og:url" content="https://l1m00ns.github.io/easystream-website/">
+<meta property="og:image" content="https://l1m00ns.github.io/easystream-website/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La fenêtre d'EasyStream pendant un live de démonstration">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="./img/logo-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./img/logo-180.png">
+<link rel="preload" href="./fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script src="./site.js" defer></script>
+</head>
+<body>
+<a class="key skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="./img/logo.svg" width="34" height="34" alt=""> EasyStream</a>
+    <nav aria-label="Principale">
+      <a href="./#fonctions">Fonctions</a>
+      <a href="./#questions">Questions</a>
+      <a class="key" href="./download/">Télécharger</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="hero">
+  <div class="wrap">
+    <h1>La régie de tes lives TikTok</h1>
+    <div class="pitch">
+      <p>EasyStream réunit tes scènes, ton son, tes alertes et tes cadeaux dans une seule fenêtre. C’est une application Windows écrite en Rust : 318 Mo de mémoire au maximum pendant nos essais, enregistrement et replay compris.</p>
+      <div class="get">
+        <a class="key go" href="https://github.com/l1m00ns/easystream-website/releases/download/v0.1.0/EasyStream_0.1.0_x64-setup.exe">Télécharger pour Windows</a>
+        <p class="dim">Gratuit, 4,3 Mo, Windows 10 et 11.<br><a href="./download/">Aide à l’installation</a></p>
+      </div>
+    </div>
+  </div>
+  <figure class="screen">
+    <picture data-tones>
+      <source media="(max-width: 40rem)" srcset="./img/direct-ardoise.webp" width="828" height="1458">
+      <img src="./img/regie-ardoise-1432.webp" srcset="./img/regie-ardoise-1432.webp 1432w, ./img/regie-ardoise-2864.webp 2864w" sizes="(min-width: 92.5rem) 90rem, calc(100vw - 2.5rem)" width="2864" height="1792" fetchpriority="high" alt="La régie d'EasyStream pendant un live : scènes et sources à gauche, image verticale au centre, événements du live, réglages et table de mixage à droite.">
+    </picture>
+    <figcaption class="paint">
+      <span id="teintes">L’app existe en quatre teintes. Essaie-les ici :</span>
+      <span role="group" aria-labelledby="teintes">
+        <button class="key" type="button" data-paint="ardoise" aria-pressed="true"><span class="chip" style="--c:#465661"></span>Ardoise</button><button class="key" type="button" data-paint="graphite" aria-pressed="false"><span class="chip" style="--c:#525256"></span>Graphite</button><button class="key" type="button" data-paint="sapin" aria-pressed="false"><span class="chip" style="--c:#415a4f"></span>Sapin</button><button class="key" type="button" data-paint="clair" aria-pressed="false"><span class="chip" style="--c:#e6ebed"></span>Clair</button>
+      </span>
+    </figcaption>
+  </figure>
+</section>
+<section id="fonctions">
+  <div class="wrap pair">
+    <div><picture data-tones><img class="shot" src="./img/evenements-ardoise.webp" width="790" height="1038" alt="Le panneau des événements : spectateurs, likes, roses, diamants, abonnés gagnés, partages, puis le fil du live et les meilleurs soutiens." loading=lazy></picture></div>
+    <div class="text">
+      <h2>Chaque rose est comptée</h2>
+      <p>Roses, cadeaux, diamants, likes, abonnés et partages arrivent en temps réel, et les combos ne sont jamais comptés deux fois.</p>
+      <ul class="facts">
+        <li>Alertes avec ton texte, ton son et, si tu veux, une voix qui les lit</li>
+        <li>Une alerte différente selon le cadeau ou son nombre de diamants</li>
+        <li>Objectifs qui se relèvent tout seuls une fois atteints</li>
+        <li>Compteurs, classement des soutiens et chat posés dans l’image</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Tout peut devenir une source</h2>
+    <dl class="bay">
+      <div><dt>Capturer</dt><dd><ul><li>Écran</li><li>Fenêtre</li><li>Jeu</li><li>Caméra</li></ul></dd></div>
+      <div><dt>Ajouter</dt><dd><ul><li>Vidéo</li><li>Page web</li><li>Image</li><li>Diaporama</li><li>Texte</li><li>Couleur</li></ul></dd></div>
+      <div><dt>Animer le live</dt><dd><ul><li>Alertes</li><li>Chat</li><li>Objectif</li><li>Compteur</li><li>Classement</li><li>Dernier événement</li><li>Minuteur</li><li>Horloge</li></ul></dd></div>
+    </dl>
+    <div class="cols">
+      <div><h3>Deux méthodes de capture</h3><p class="dim">DXGI ou Windows Graphics Capture : tu choisis, ou EasyStream prend la meilleure.</p></div>
+      <div><h3>Retouche comprise</h3><p class="dim">Fond vert, recadrage, flou, couleurs, bordures et coins arrondis sur chaque source.</p></div>
+      <div><h3>Vertical ou horizontal</h3><p class="dim">Chaque format garde sa propre mise en page. Tu passes de l’un à l’autre en un clic.</p></div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Une vraie table de mixage</h2>
+    <div class="wide-shot"><picture data-tones><img class="shot" src="./img/son-ardoise.webp" width="1410" height="530" alt="La table de mixage : une piste par programme avec niveau et curseur, et une table de sons à côté." loading=lazy></picture></div>
+    <div class="cols">
+      <div><h3>Une piste par programme</h3><p class="dim">Micro, son du PC ou une seule application : le jeu d’un côté, la musique de l’autre.</p></div>
+      <div><h3>Ta voix d’abord</h3><p class="dim">Réduction de bruit, égaliseur, compresseur et voix modifiées. Le reste baisse quand tu parles.</p></div>
+      <div><h3>Sons à portée de main</h3><p class="dim">Une table de sons à compléter avec tes fichiers, et des raccourcis clavier pour les lancer.</p></div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap pair flip">
+    <div class="text">
+      <h2>Demande, l’agent règle le studio</h2>
+      <p>Relie Claude Code, Codex ou OpenCode, puis décris le résultat voulu : « Ajoute un objectif de 1 000 roses », « Prépare une scène de pause ».</p>
+      <p>Tu choisis ce que l’agent peut faire, point par point. Filmer un écran, ouvrir un micro ou passer en direct demande toujours ton accord, et Ctrl Z annule ce qu’il change.</p>
+    </div>
+    <div><picture data-tones><img class="shot" src="./img/agents-ardoise.webp" width="736" height="1000" alt="Les droits des agents : scènes, son, image, chat, enregistrement et direct, chacun réglé sur Oui, Demander ou Non." loading=lazy></picture></div>
+  </div>
+</section>
+<section>
+  <div class="wrap pair flip">
+    <table class="sheet">
+      <caption>Mesuré le 26 décembre 2026 sur un PC avec carte NVIDIA, vers un serveur local</caption>
+      <tbody class="num">
+        <tr><th scope="row">Mémoire au repos</th><td>260 Mo</td></tr>
+        <tr><th scope="row">Mémoire en plein direct</th><td>318 Mo au maximum, enregistrement et replay compris</td></tr>
+        <tr><th scope="row">Image envoyée</th><td>1080 × 1920 à 60 images par seconde</td></tr>
+        <tr><th scope="row">Images sautées</th><td>0 pendant un essai de 3 min 10 s. Il peut y en avoir quelques-unes si le PC est très chargé.</td></tr>
+        <tr><th scope="row">Encodage</th><td>H.264, par la carte graphique</td></tr>
+      </tbody>
+    </table>
+    <div class="text">
+      <h2>Léger, chiffres à l’appui</h2>
+      <p>L’image est composée et encodée par la carte graphique. Ton processeur garde de la marge pour ton jeu.</p>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Ton premier live</h2>
+    <ol class="steps">
+      <li><h3>Installe EasyStream</h3><p class="dim">L’installation se fait dans ta session Windows, sans droits d’administrateur.</p></li>
+      <li><h3>Colle ta clé de stream</h3><p class="dim">TikTok fournit une adresse de serveur et une clé aux comptes qui y ont accès. EasyStream les range dans le coffre de Windows.</p></li>
+      <li><h3>Passe en direct</h3><p class="dim">Compose ta scène, vérifie ton son, puis appuie sur « Passer en direct ». Tu peux enregistrer en même temps.</p></li>
+    </ol>
+  </div>
+</section>
+<section id="questions">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div class="ask">
+      <details><summary>EasyStream est-il un produit TikTok ?</summary><p>Non. C’est un logiciel indépendant, sans lien avec TikTok ni ByteDance. Il utilise la connexion officielle proposée aux développeurs et la clé de stream que TikTok te donne.</p></details>
+      <details><summary>Comment arrivent le chat et les cadeaux ?</summary><p>TikTok n’offre pas d’accès public à ces événements. EasyStream passe par Euler Stream, un service tiers, avec ta propre clé. Sans elle, le direct, les scènes et le son fonctionnent, mais pas les alertes ni les compteurs.</p></details>
+      <details><summary>Pourquoi Windows affiche-t-il un avertissement ?</summary><p>L’installateur n’est pas encore signé par un certificat payant, et Windows prévient dans ce cas. La <a href='./download/'>page de téléchargement</a> donne l’empreinte du fichier pour vérifier que tu as le bon.</p></details>
+      <details><summary>Que voit EasyStream de mes données ?</summary><p>Rien ne nous parvient : il n’y a ni compte EasyStream, ni serveur, ni mesure d’audience. Tes clés restent dans le coffre de Windows. Le détail est dans la <a href='./privacy/'>politique de confidentialité</a>.</p></details>
+      <details><summary>La version 0.1.0 est-elle prête pour un live important ?</summary><p>C’est une première version. Le direct, l’enregistrement et le replay ont été testés vers un serveur local, pas encore pendant un vrai live TikTok. Fais un essai avant un rendez-vous qui compte.</p></details>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="last">
+      <div><h2>Prêt à passer en direct ?</h2><p class="dim">Version 0.1.0 pour Windows 10 et 11, 64 bits.</p></div>
+      <a class="key go" href="https://github.com/l1m00ns/easystream-website/releases/download/v0.1.0/EasyStream_0.1.0_x64-setup.exe">Télécharger pour Windows</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>EasyStream est un logiciel indépendant. Il n'est ni affilié à TikTok ou à ByteDance, ni approuvé par eux.</p>
+    <ul>
+      <li><a href="./download/">Télécharger</a></li>
+      <li><a href="./terms/">Conditions d'utilisation</a></li>
+      <li><a href="./privacy/">Confidentialité</a></li>
+      <li><a href="https://github.com/l1m00ns/easystream-website/issues">Signaler un problème</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

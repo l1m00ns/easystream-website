@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://l1m00ns.github.io/easystream-website/sitemap.xml

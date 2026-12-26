@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr" data-tone="ardoise">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité d'EasyStream</title>
+<meta name="description" content="Ce que l'application EasyStream garde sur ton PC, ce qu'elle envoie, à qui, et comment tout effacer.">
+<link rel="canonical" href="https://l1m00ns.github.io/easystream-website/privacy/">
+<meta name="theme-color" content="#29333a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="EasyStream">
+<meta property="og:title" content="Politique de confidentialité d'EasyStream">
+<meta property="og:description" content="Ce que l'application EasyStream garde sur ton PC, ce qu'elle envoie, à qui, et comment tout effacer.">
+<meta property="og:url" content="https://l1m00ns.github.io/easystream-website/privacy/">
+<meta property="og:image" content="https://l1m00ns.github.io/easystream-website/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La fenêtre d'EasyStream pendant un live de démonstration">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="../img/logo-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../img/logo-180.png">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="key skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../img/logo.svg" width="34" height="34" alt=""> EasyStream</a>
+    <nav aria-label="Principale">
+      <a href="../#fonctions">Fonctions</a>
+      <a href="../#questions">Questions</a>
+      <a class="key" href="../download/">Télécharger</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<div class="wrap page">
+  <h1>Politique de confidentialité</h1>
+  <p class="lead">EasyStream n’a ni compte, ni serveur, ni mesure d’audience. Tes données restent sur ton PC ou partent directement vers les services que tu choisis. Rien ne nous est envoyé.</p>
+  <p class="dim" style="margin-top:.8rem">En vigueur depuis le 26 décembre 2026.</p>
+  <div class="legal">
+    <nav class="toc" aria-label="Sur cette page"><a href="#pc">Ce qui reste sur ton PC</a><a href="#dehors">Ce qui part, et vers qui</a><a href="#tiktok">Ton compte TikTok</a><a href="#spectateurs">Tes spectateurs</a><a href="#capture">Caméra, micro et écran</a><a href="#site">Ce site</a><a href="#vie">Tes droits</a><a href="#changements">Changements</a></nav>
+    <div class="prose">
+      <section id="pc"><h2>Ce qui reste sur ton PC</h2><table class="sheet stack"><caption>Données enregistrées par l’application</caption><thead><tr><th scope=col>Donnée</th><th scope=col>Où</th><th scope=col>Comment l’effacer</th></tr></thead><tbody><tr><th scope=row>Clés de stream, clé Euler Stream, clés TikTok for Developers, session TikTok</th><td>Gestionnaire d’identification de Windows, sous des noms qui commencent par EasyStream</td><td>Supprime ces lignes dans le Gestionnaire d’identification, partie « Informations d’identification Windows »</td></tr><tr><th scope=row>Scènes, réglages, nom d’utilisateur TikTok</th><td>Un fichier de projet, dans <code>%APPDATA%\<wbr>app.easystream.studio</code></td><td>Supprime ce dossier</td></tr><tr><th scope=row>Cookies et fichiers temporaires des pages web ajoutées comme sources</th><td>Un espace séparé de ton navigateur, dans <code>%LOCALAPPDATA%\<wbr>app.easystream.studio</code></td><td>Supprime ce dossier</td></tr><tr><th scope=row>Conversations avec un agent</th><td>Dans les fichiers de l’agent lui-même, selon ses propres réglages</td><td>Suis les indications de l’agent</td></tr><tr><th scope=row>Enregistrements et replays</th><td>Le dossier Vidéos, EasyStream, ou celui que tu choisis</td><td>Supprime les fichiers</td></tr></tbody></table></section><section id="dehors"><h2>Ce qui part, et vers qui</h2><p>EasyStream contacte uniquement les services dont tu te sers :</p><table class="sheet stack"><caption>Destinataires</caption><thead><tr><th scope=col>Service</th><th scope=col>Quand</th><th scope=col>Ce qui est envoyé</th></tr></thead><tbody><tr><th scope=row>TikTok</th><td>Quand tu relies ton compte</td><td>La demande de connexion et les clés de ton application développeur</td></tr><tr><th scope=row>Euler Stream</th><td>Quand tu reçois les événements du live</td><td>Ton nom d’utilisateur TikTok et ta clé Euler Stream</td></tr><tr><th scope=row>Le serveur de diffusion que tu as saisi</th><td>Pendant un direct</td><td>L’image, le son et ta clé de stream</td></tr><tr><th scope=row>Les sites ajoutés comme sources</th><td>Quand la source est affichée</td><td>Les mêmes informations qu’un navigateur qui ouvre la page</td></tr><tr><th scope=row>Le fournisseur de ton agent</th><td>Quand tu utilises un agent</td><td>Tes demandes et ce que tu l’autorises à voir : scènes, image du live, chat</td></tr></tbody></table><p>Comme pour toute connexion à Internet, ces services voient ton adresse IP. Chacun applique sa propre politique de confidentialité. L’interface s’appuie sur WebView2, un composant de Windows fourni par Microsoft.</p></section><section id="tiktok"><h2>Ton compte TikTok</h2><p>La connexion passe par Login Kit, l’outil officiel de TikTok. Elle s’ouvre dans ton navigateur : EasyStream ne voit jamais ton mot de passe.</p><p>L’application demande deux autorisations, <code>user.info.basic</code> et <code>user.info.profile</code>. Elle reçoit ton nom affiché, ta photo et ton nom d’utilisateur. Ils servent à t’afficher dans la barre de titre et à trouver ton live. Elle ne lit ni tes vidéos, ni tes messages privés, ni ta liste d’abonnés, et ne publie rien.</p><p>« Se déconnecter » demande à TikTok d’annuler l’accès et efface la session du PC. Tu peux aussi retirer l’accès depuis les réglages de sécurité de ton compte TikTok.</p></section><section id="spectateurs"><h2>Tes spectateurs</h2><p>Pendant un live, EasyStream affiche les pseudos, messages, cadeaux, likes, abonnements et partages reçus par Euler Stream. Ils restent dans la mémoire de l’application et disparaissent à sa fermeture.</p><p>S’ils sont visibles dans ton image, par exemple avec la source Chat, ils apparaissent aussi dans ton live et dans tes enregistrements. C’est alors toi qui décides de ce que tu gardes et de ce que tu publies.</p></section><section id="capture"><h2>Caméra, micro et écran</h2><p>EasyStream capture seulement les sources et les pistes que tu ajoutes. Un micro coupé dans l’app est réellement fermé. Un agent ne peut pas filmer un écran, une fenêtre ou une caméra, ni ouvrir un micro, sans ton accord.</p></section><section id="site"><h2>Ce site</h2><p>Ce site ne dépose aucun cookie et ne contient ni publicité, ni outil de statistiques. Sa police et ses images sont servies depuis la même adresse.</p><p>Il est hébergé par GitHub, qui enregistre l’adresse IP des visiteurs pour la sécurité. Le téléchargement de l’installateur passe aussi par GitHub. Vois la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>.</p></section><section id="vie"><h2>Tes droits</h2><p>Nous ne détenons aucune donnée sur toi : tu consultes, corriges et effaces tout directement sur ton PC. Pour les données tenues par TikTok, Euler Stream, GitHub ou un autre service, adresse-toi à lui.</p><p>Si tu nous écris <a href="https://github.com/l1m00ns/easystream-website/issues">sur GitHub</a>, ton message et ton nom de compte y sont publics. Tu peux le modifier, ou nous demander de le supprimer. Dans l’Union européenne, tu peux aussi t’adresser à l’autorité de protection des données de ton pays, la CNIL en France.</p></section><section id="changements"><h2>Changements</h2><p>Si l’application se met à traiter d’autres données, cette page sera mise à jour avant la version concernée. La date en haut de page indique la version en vigueur, et <a href="https://github.com/l1m00ns/easystream-website/commits/main/privacy/index.html">l’historique complet</a> est public.</p></section>
+    </div>
+  </div>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>EasyStream est un logiciel indépendant. Il n'est ni affilié à TikTok ou à ByteDance, ni approuvé par eux.</p>
+    <ul>
+      <li><a href="../download/">Télécharger</a></li>
+      <li><a href="../terms/">Conditions d'utilisation</a></li>
+      <li><a href="../privacy/" aria-current="page">Confidentialité</a></li>
+      <li><a href="https://github.com/l1m00ns/easystream-website/issues">Signaler un problème</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

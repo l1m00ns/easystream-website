@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr" data-tone="ardoise">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Télécharger EasyStream pour Windows</title>
+<meta name="description" content="Installateur EasyStream 0.1.0 pour Windows 10 et 11, empreinte SHA-256, matériel nécessaire et désinstallation.">
+<link rel="canonical" href="https://l1m00ns.github.io/easystream-website/download/">
+<meta name="theme-color" content="#29333a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="EasyStream">
+<meta property="og:title" content="Télécharger EasyStream pour Windows">
+<meta property="og:description" content="Installateur EasyStream 0.1.0 pour Windows 10 et 11, empreinte SHA-256, matériel nécessaire et désinstallation.">
+<meta property="og:url" content="https://l1m00ns.github.io/easystream-website/download/">
+<meta property="og:image" content="https://l1m00ns.github.io/easystream-website/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La fenêtre d'EasyStream pendant un live de démonstration">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="../img/logo-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../img/logo-180.png">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="key skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../img/logo.svg" width="34" height="34" alt=""> EasyStream</a>
+    <nav aria-label="Principale">
+      <a href="../#fonctions">Fonctions</a>
+      <a href="../#questions">Questions</a>
+      <a class="key" href="../download/" aria-current="page">Télécharger</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<div class="wrap page">
+  <h1>Télécharger EasyStream</h1>
+  <p class="lead">Un seul fichier, installé dans ta session Windows. Aucun droit d’administrateur, aucun compte à créer.</p>
+  <div class="file">
+    <div>
+      <h2>EasyStream_0.1.0_x64-setup.exe</h2>
+      <p class="dim">Version 0.1.0 du 26 décembre 2026, 4,3 Mo</p>
+    </div>
+    <a class="key go" href="https://github.com/l1m00ns/easystream-website/releases/download/v0.1.0/EasyStream_0.1.0_x64-setup.exe">Télécharger pour Windows</a>
+  </div>
+  <div class="legal">
+    <nav class="toc" aria-label="Sur cette page">
+      <a href="#avertissement">L’avertissement de Windows</a><a href="#empreinte">Vérifier le fichier</a><a href="#besoins">Ce qu’il te faut</a><a href="#desinstaller">Désinstaller</a>
+    </nav>
+    <div class="prose">
+      <section id="avertissement"><h2>L’avertissement de Windows</h2>
+        <p>L’installateur n’est pas signé par un certificat payant. Windows peut donc afficher « Windows a protégé votre ordinateur ». Vérifie d’abord l’empreinte ci-dessous. Si elle correspond, choisis « Informations complémentaires », puis « Exécuter quand même ».</p>
+        <p>Télécharge EasyStream uniquement depuis ce site ou <a href="https://github.com/l1m00ns/easystream-website/releases">sa page GitHub</a>.</p></section>
+      <section id="empreinte"><h2>Vérifier le fichier</h2>
+        <p>Ouvre PowerShell dans le dossier du téléchargement et lance :</p>
+        <p class="sum"><code>Get-FileHash .\EasyStream_0.1.0_x64-setup.exe</code></p>
+        <p>Le résultat doit être cette empreinte SHA-256, en majuscules ou en minuscules :</p>
+        <p class="sum"><code>a25e8729e7b675b937700de41596ed18d5a69e671f625b6d7d2a616eadc18430</code> <button class="key" type="button" data-copy="a25e8729e7b675b937700de41596ed18d5a69e671f625b6d7d2a616eadc18430">Copier l’empreinte</button></p></section>
+      <section id="besoins"><h2>Ce qu’il te faut</h2>
+        <table class="sheet stack"><tbody>
+          <tr><th scope="row">Système</th><td>Windows 10 ou 11, 64 bits</td></tr>
+          <tr><th scope="row">Carte graphique</th><td>Une carte NVIDIA, AMD ou Intel qui encode le H.264</td></tr>
+          <tr><th scope="row">Composant Windows</th><td>WebView2, déjà présent sur Windows 11. L’installateur l’ajoute s’il manque.</td></tr>
+          <tr><th scope="row">Pour passer en direct</th><td>L’adresse de serveur et la clé de stream fournies par TikTok, ou par un autre service qui accepte le RTMP</td></tr>
+          <tr><th scope="row">Pour les alertes et le chat</th><td>Une clé <a href="https://www.eulerstream.com/">Euler Stream</a></td></tr>
+          <tr><th scope="row">Pour relier ton compte</th><td>Les clés d’une application <a href="https://developers.tiktok.com/">TikTok for Developers</a>. Facultatif : tu peux aussi écrire ton nom d’utilisateur à la main.</td></tr>
+        </tbody></table></section>
+      <section id="desinstaller"><h2>Désinstaller</h2>
+        <p>Passe par Paramètres, Applications, Applications installées, puis EasyStream. </p>
+        <p>Tes clés sont rangées dans le coffre de Windows, que la désinstallation ne vide pas. Pour les effacer, ouvre le Gestionnaire d’identification de Windows, choisis « Informations d’identification Windows » et supprime les lignes qui commencent par EasyStream.</p>
+        <p>Tes enregistrements restent dans le dossier Vidéos, EasyStream.</p></section>
+    </div>
+  </div>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>EasyStream est un logiciel indépendant. Il n'est ni affilié à TikTok ou à ByteDance, ni approuvé par eux.</p>
+    <ul>
+      <li><a href="../download/">Télécharger</a></li>
+      <li><a href="../terms/">Conditions d'utilisation</a></li>
+      <li><a href="../privacy/">Confidentialité</a></li>
+      <li><a href="https://github.com/l1m00ns/easystream-website/issues">Signaler un problème</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
